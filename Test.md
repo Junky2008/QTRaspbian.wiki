@@ -1,6 +1,10 @@
 # Test
 In the [Previous Step](Setup QT) you have configured QTCreator to use the ARM compiler for the Raspberry Pi device. Next we will test if everything works as expected.
 
+To use the configuration from the Raspberry Pi, The image you have made needs to be mounted.
+
+> `sudo mount -o loop,offset=62914560 2015-02-16-raspbian-wheezy.img /mnt/rasp-pi-rootfs`
+
 First download the test files in this repository:
 
 > `git clone https://github.com/Junky2008/QTRaspbian.git`
