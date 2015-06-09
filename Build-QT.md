@@ -60,8 +60,7 @@ To build QT, first the toolchain should be configured:
 Then QTBase should be built:
 
 > `cd ~/opt/qt5/qtbase`<br>
-> `./configure -opengl es2 -device linux-rasp-pi-g++ -device-option CROSS_COMPILE=~/opt/gcc-4.7-linaro-rpi-
-gnueabihf/bin/arm-linux-gnueabihf- -sysroot /mnt/rasp-pi-rootfs -opensource -confirm-license -optimized-qmake -reduce-exports -release -make libs
+> `./configure -opengl es2 -device linux-rasp-pi-g++ -device-option CROSS_COMPILE=~/opt/gcc-4.7-linaro-rpi-gnueabihf/bin/arm-linux-gnueabihf- -sysroot /mnt/rasp-pi-rootfs -opensource -confirm-license -optimized-qmake -reduce-exports -release -make libs
 -prefix /usr/local/qt5pi`<br>
 > `make -j 4`<br>
 > `sudo make install`
