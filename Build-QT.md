@@ -29,7 +29,7 @@ Then download the files:
 
 - Cross-compile library
 
-> `git clone git://gitorious.org/cross-compile-tools/cross-compile-tools.git`
+> `git clone https://gitorious.org/cross-compile-tools/cross-compile-tools.git`
 
 - QT5
 
